@@ -1,45 +1,48 @@
-# 📈 Trader Behavior Analysis Using Fear & Greed Index
+# Crypto Trader Behavior Analysis Using Market Sentiment
 
 ## Project Overview
 
-This project analyzes historical trader performance together with the Fear & Greed Index to understand how market sentiment influences trading behavior and profitability.
+This project analyzes historical cryptocurrency trading data together with the Fear & Greed Index to understand how market sentiment influences trader behavior and profitability.
 
-The project includes data preprocessing, exploratory data analysis (EDA), trader segmentation, visualizations, and strategy recommendations.
+The analysis combines trading records with daily market sentiment to evaluate trader performance under different market conditions.
 
 ---
 
 ## Objectives
 
-- Clean and preprocess trading and sentiment datasets
-- Merge both datasets using trading date
-- Analyze trader performance across different market sentiments
-- Compare Fear vs Greed market conditions
-- Segment traders based on trading behavior
-- Generate actionable insights and strategy recommendations
+- Clean and preprocess trading data
+- Merge trading data with Fear & Greed Index
+- Analyze trader performance across market sentiment
+- Segment traders based on behavior
+- Generate actionable insights
 
 ---
 
 ## Dataset
 
-### 1. Historical Trader Data
+### Historical Trader Data
+
 Contains:
+
 - Account
 - Coin
 - Execution Price
-- Trade Size
+- Size USD
 - Closed PnL
 - Direction
 - Timestamp
 
-### 2. Fear & Greed Index
+### Fear & Greed Index
+
 Contains:
+
 - Date
-- Fear & Greed Value
-- Market Sentiment Classification
+- Sentiment Classification
+- Sentiment Value
 
 ---
 
-## Tools Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -49,74 +52,53 @@ Contains:
 
 ---
 
-## Analysis Performed
+## Project Workflow
 
-- Data Cleaning
-- Missing Value Analysis
-- Duplicate Detection
-- Date Conversion
-- Dataset Merging
-- Daily PnL Analysis
-- Win Rate Analysis
-- Trade Frequency Analysis
-- Position Size Analysis
-- Long vs Short Analysis
-- Trader Segmentation
-- Strategy Recommendations
+1. Data Cleaning
+2. Data Transformation
+3. Merge Datasets
+4. Exploratory Data Analysis
+5. Sentiment Analysis
+6. Trader Segmentation
+7. Visualization
+8. Business Insights
 
 ---
 
 ## Visualizations
 
-- Average PnL by Market Sentiment
-- Win Rate Comparison
-- Trade Frequency Analysis
-- Long vs Short Distribution
-- PnL Distribution (Box Plot)
+The project includes the following charts:
+
+- Average Closed PnL by Market Sentiment
+- Win Rate by Market Sentiment
+- Trade Frequency by Market Sentiment
+- Average Position Size by Market Sentiment
+- Trading Direction by Market Sentiment
+- Average Closed PnL by Trader Segment
 
 ---
 
 ## Key Insights
 
-- Compared trader profitability during Fear and Greed market conditions.
-- Analyzed how market sentiment affects trading behavior.
-- Identified trader segments based on consistency and trading activity.
-- Proposed strategy recommendations using data-driven insights.
-
----
-
-## Project Structure
-
-```
-├── data/
-│   ├── historical_data.csv
-│   ├── fear_greed_index.csv
-│
-├── notebook/
-│   └── Trader_Analysis.ipynb
-│
-├── images/
-│   ├── avg_pnl.png
-│   ├── win_rate.png
-│   ├── trade_frequency.png
-│
-├── README.md
-├── requirements.txt
-```
+- Extreme Greed recorded the highest average profitability and win rate.
+- Fear market conditions showed the highest trading activity.
+- Large position traders achieved higher average profits than small position traders.
+- Trading behavior changes significantly with market sentiment.
 
 ---
 
 ## Future Improvements
 
-- Machine Learning model for profitability prediction
-- Interactive Streamlit dashboard
-- Advanced trader clustering
-- Real-time sentiment integration
+- Build predictive machine learning models.
+- Develop an interactive dashboard using Power BI or Streamlit.
+- Perform time-series forecasting on trader performance.
 
 ---
 
 ## Author
 
-**Khushi Ranka**
+Khushi Ranka
 
-B.Tech CSE | Data Analytics | Python | Machine Learning
+B.Tech Computer Science
+
+JECRC University
